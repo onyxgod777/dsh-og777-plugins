@@ -1,0 +1,40 @@
+{
+  "name": "@local/global-newsstand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A global newsstand in the DSH sidebar: a live front page assembled from 25 news feeds across 23 newsrooms on six continents, with region and topic filters, a reading list, and an article brief.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.template.js",
+    "fallback.json",
+    "cordis.patch.yml",
+    "lib/feeds.js",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "scripts/build-client.mjs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

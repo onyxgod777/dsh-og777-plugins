@@ -1,0 +1,20 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gns-ink" x1="8" y1="8" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FA8FF"/>
+      <stop offset="1" stop-color="#3F6FD1"/>
+    </linearGradient>
+    <mask id="gns-globe-cut">
+      <rect width="36" height="36" fill="white"/>
+      <circle cx="24.5" cy="24" r="6.1" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#gns-globe-cut)">
+    <rect x="7" y="7.5" width="22" height="21" rx="3.2" stroke="url(#gns-ink)" stroke-width="2"/>
+    <path d="M7.4 13.3H28.6" stroke="url(#gns-ink)" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M10.3 17.1H18.1M10.3 20.3H18.1M10.3 23.5H15.1" stroke="#8FB6EE" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <circle cx="24.5" cy="24" r="5.8" stroke="#D96B4B" stroke-width="1.8"/>
+  <path d="M18.8 24H30.2" stroke="#D96B4B" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="24.5" cy="24" rx="2.55" ry="5.8" stroke="#D96B4B" stroke-width="1.3"/>
+</svg>

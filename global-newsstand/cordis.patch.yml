@@ -1,0 +1,5 @@
+# Adds the Global Newsstand Host route and its browser page.
+- insert:
+    - id: global-newsstand
+      name: '@local/global-newsstand'
+      config: {}

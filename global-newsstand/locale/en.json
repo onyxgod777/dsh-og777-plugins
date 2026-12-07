@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Global newsstand",
+    "description": "A live global front page in the left sidebar. Open Global newsstand to read a front page assembled from 25 news feeds across 23 newsrooms on six continents, with a moving wire, lead and regional stories, region and topic filters, a search box, and a reading list saved only in this browser. Select any headline to open an article brief with the source's summary and a link to the full story. The Host fetches public RSS and Atom feeds roughly every six minutes and serves them same-origin; if the live feeds are unavailable the page shows a saved edition and a Retry action. Headlines and summaries link to their original newsrooms and no article text is copied; preview images load from the publishers' image servers in the browser. Turning the bundle off removes the sidebar entry, the page, and the data route; the reading list remains in this browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}
