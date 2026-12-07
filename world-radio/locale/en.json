@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "World radio",
+    "description": "A hi-tech world radio in the left sidebar. Open World radio to tune a virtual global band: drag the band or use the arrow keys, then press play. The panel plays a station's live stream over HTTPS, shows its codec, bitrate, signal meter and mean solar time, and remembers favorites, volume and the last tuned station in this browser. Region chips, a country picker, a search box and a station list cover stations from the Americas, Europe, Africa, the Middle East and Asia-Pacific. Audio plays while the panel is open. The Host asks the public radio-browser.info directory for top-voted HTTPS stations in every country it reports — from two to twenty per country, about 1,800 stations in about 230 countries — normalizes the list, and serves it same-origin, cached for three hours; when the directory is unreachable, a saved band baked into the package appears with a retry action. No account or listening data is sent anywhere. Turning the bundle off removes the sidebar entry, the panel and the directory route.",
+    "detail": "docs/DETAIL.md"
+  }
+}

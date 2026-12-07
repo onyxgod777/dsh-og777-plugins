@@ -1,0 +1,5 @@
+# Adds the World radio Host route and its browser panel.
+- insert:
+    - id: world-radio
+      name: '@local/world-radio'
+      config: {}

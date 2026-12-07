@@ -1,0 +1,41 @@
+{
+  "name": "@local/world-radio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A hi-tech world radio in the DSH sidebar: a virtual global tuning band with station ticks, live stream playback, signal and spectrum readouts, and region, search and favorites filters over about 1,800 stations in about 230 countries.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.template.js",
+    "fallback.json",
+    "cordis.patch.yml",
+    "lib/catalog.js",
+    "lib/directory.js",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "scripts/build-fallback.mjs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
