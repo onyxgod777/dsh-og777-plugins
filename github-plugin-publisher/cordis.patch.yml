@@ -1,0 +1,5 @@
+# Adds the GitHub plugin publisher panel and its owner-only commit endpoint.
+- insert:
+    - id: github-plugin-publisher
+      name: '@local/github-plugin-publisher'
+      config: {}

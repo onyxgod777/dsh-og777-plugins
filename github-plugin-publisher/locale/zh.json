@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub 插件发布",
+    "description": "在左侧边栏添加 GitHub 发布入口。使用个人访问令牌连接 GitHub 账户，选择仓库，扫描本地 DSH 插件文件夹，然后把全部文件作为一个 Git 提交发布。令牌保存在本机的 DSH 凭据存储中；页面只向仅所有者可用的 Host 路由发送文件夹路径、仓库、分支和提交信息。仅接受 DSH 插件包（package.json 含 dsh.bundle.patch，或有 cordis.patch.yml）：最多 500 个文件、单文件 2 MiB、单次提交 16 MiB。文件按原样提交，不执行构建。关闭该 bundle 会移除侧边栏入口、面板和提交通道。"
+  },
+  "panel": "GitHub 发布"
+}

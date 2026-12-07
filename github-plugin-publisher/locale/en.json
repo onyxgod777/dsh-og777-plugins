@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub plugin publisher",
+    "description": "Adds a GitHub publisher entry to the left sidebar. Connect a GitHub account with a personal access token, choose a repository, scan a local DSH plugin folder, and commit every file as one Git commit. The token is kept by the DSH credential store on this machine; the page sends only a folder path, repository, branch, and message to an owner-only Host route. Only DSH plugin packages are accepted (package.json with dsh.bundle.patch, or a cordis.patch.yml): up to 500 files, 2 MiB per file, and 16 MiB per commit. Files are committed as-is; no build runs. Turning the bundle off removes the sidebar entry, the panel, and the commit route."
+  },
+  "panel": "GitHub publisher"
+}
